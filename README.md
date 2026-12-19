@@ -1,4 +1,4 @@
-# deploy-preflight — ¿está el proyecto en orden antes de clientes?
+# Deploy Seguro — semáforo pre-producción
 
 Skill para agentes CLI que corre **antes de cualquier deploy**: revisa en 6 bloques si el proyecto
 está listo para ponerlo frente a un cliente, y devuelve un semáforo **ROJO / ÁMBAR / VERDE** con
